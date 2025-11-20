@@ -1,1 +1,45 @@
 Sample Test File over Golang http.FileServer
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webシステム構築基礎 第２回課題</title>
+</head>
+<body>
+    <div id="clock">--:--:--</div>
+
+  <script>
+    function updateClock() {
+      const now = new Date();
+      const h = String(now.getHours()).padStart(2, '0');
+      const m = String(now.getMinutes()).padStart(2, '0');
+      const s = String(now.getSeconds()).padStart(2, '0');
+      document.getElementById('clock').textContent = `${h}:${m}:${s}`;
+    }
+
+    setInterval(updateClock, 1000);
+    updateClock();
+  </script>
+
+    <img src="food_ramen_woman.png" width="300" alt="トップ画像">
+    <h1>Webシステム構築基礎 第２回課題</h1>
+    <p>AAA23105　永岡拓海</p>
+    <div>
+        <h2>🍜 おすすめな食べ物その1　ラーメン</h2>
+        <p>ラーメンには様々な種類がありますが、一番好きなのは醤油ラーメンです。その中でも福島にある「燃えよ麺助」というお店の醤油ラーメンは絶品です。</p>
+    </div>
+    <div>
+        <h2>🍜　おすすめな食べ物その２　そうめん</h2>
+        <p>一人暮らしの味方でアレンジの幅も広く、調理も簡単であるのが魅力です。ちょっと高くても揖保乃糸しか食べません。</p>
+    </div>
+    <div>
+        <h2>🍜　好きな食べ物その３　焼肉</h2>
+        <p>南森町にある「万両」というお店がおすすめです。食べ放題に比べたら値段は張りますがその分どの料理も絶品です。</p>
+    </div>
+    <div>
+        <h3>おすすめの旅行先の紹介はこちら</h3>
+        <p><a href="second.html">２ページ目へ</a></p>
+    </div>
+</body>
+</html>
